@@ -1,4 +1,7 @@
 node_modules
 dist
+<<<<<<< HEAD
 data
+=======
+>>>>>>> 6aa6ae258eb01abfec15b28e9f41fb17bbcd03e5
 .env
