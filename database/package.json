@@ -1,0 +1,13 @@
+{
+  "name": "@telaplay/database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conexão, migrations e dados iniciais",
+  "scripts": {
+    "migrate": "node cli.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}

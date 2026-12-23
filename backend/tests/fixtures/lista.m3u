@@ -1,0 +1,20 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tvescola.br" tvg-logo="http://img.exemplo.com/escola.png" group-title="Canais | Educação",TV Exemplo, Educação HD
+http://midia.exemplo.com/live/escola.m3u8
+#EXTINF:-1 tvg-id="esporte1" group-title="Canais | Esportes",Esporte Um
+http://midia.exemplo.com/esporte1.m3u8
+#EXTINF:596 tvg-logo="http://img.exemplo.com/coelho.jpg" group-title="Filmes | Animação" parental-rating="L",O Coelho Gigante (2008)
+http://midia.exemplo.com/filmes/coelho.mp4
+#EXTINF:-1 group-title="Filmes | Ficção Científica",Aço e Lágrimas (2012) 4K
+http://midia.exemplo.com/movie/aco.mkv
+#EXTINF:-1 group-title="Séries",Vila Nova S01E01
+http://midia.exemplo.com/series/vila-101.mp4
+#EXTINF:-1 group-title="Séries",Vila Nova S01E02
+http://midia.exemplo.com/series/vila-102.mp4
+#EXTINF:-1 group-title="Canais | Esportes",Esporte Um (repetido)
+http://MIDIA.exemplo.com/esporte1.m3u8#x
+#EXTINF:-1 group-title="Canais | Notícias",Canal Sem Endereço
+#EXTINF:-1 group-title="Canais | Notícias",
+http://midia.exemplo.com/sem-nome.m3u8
+#EXTINF:-1 group-title="Canais | Notícias",Protocolo Ruim
+rtmp://midia.exemplo.com/x
